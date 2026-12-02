@@ -10698,6 +10698,15 @@ is set to around 40 V</text>
 <moduleinst name="HV2.3" module="HV2_12V" modulevariant="12V" x="53.34" y="50.8" offset="300">
 <attribute name="NAME" x="53.34" y="60.96" size="2.032" layer="95" align="bottom-center"/>
 </moduleinst>
+<moduleinst name="HV2.4" module="HV2_12V" modulevariant="24V" x="-45.72" y="121.92">
+<attribute name="NAME" value="HV2.1" x="-45.72" y="130.556" size="2.032" layer="95" align="bottom-center"/>
+</moduleinst>
+<moduleinst name="HV1.3" module="HV1" modulevariant="5V" x="-45.72" y="144.78">
+<attribute name="NAME" value="HV1.1" x="-45.72" y="153.416" size="2.032" layer="95" align="bottom-center"/>
+</moduleinst>
+<moduleinst name="LV4" module="LV" x="-45.72" y="96.52">
+<attribute name="NAME" x="-45.72" y="104.902" size="2.032" layer="95" align="bottom-center"/>
+</moduleinst>
 </moduleinsts>
 <instances>
 <instance part="FRAME1" gate="G$1" x="0" y="0" smashed="yes">
