@@ -2692,7 +2692,8 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <text x="0" y="2" size="1.5" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
 </package>
 <package name="B02B-XASK-1">
-<description>&lt;a href = https://datasheet.lcsc.com/lcsc/1811011929_JST-Sales-America-B04B-XASK-1-LF-SN_C264994.pdf&gt;Datasheet&lt;/a&gt;</description>
+<description>&lt;a href = https://datasheet.lcsc.com/lcsc/1811011929_JST-Sales-America-B04B-XASK-1-LF-SN_C264994.pdf&gt;Datasheet&lt;/a&gt;
+&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <wire x1="-3.75" y1="-2.5" x2="-1.34" y2="-2.5" width="0.15" layer="21"/>
 <wire x1="-1.34" y1="-2.5" x2="1.34" y2="-2.5" width="0.15" layer="21"/>
 <wire x1="1.34" y1="-2.5" x2="3.75" y2="-2.5" width="0.15" layer="21"/>
@@ -5964,7 +5965,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <rectangle x1="-2.15" y1="2" x2="-1.66" y2="3.1" layer="51"/>
 <circle x="-1.95" y="-1" radius="0.2" width="0.15" layer="21"/>
 </package>
-<package name="SOT23-6@1">
+<package name="SOT23-6">
 <description>&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.135,"rx":180.0,"ry":0.0,"rz":90.0}--&gt;</description>
 <smd name="1" x="-1.3" y="0.95" dx="1" dy="0.65" layer="1"/>
 <smd name="2" x="-1.3" y="0" dx="1" dy="0.65" layer="1"/>
@@ -5986,6 +5987,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <circle x="-0.35" y="1.1" radius="0.15" width="0.3" layer="21"/>
 </package>
 <package name="HTSSOP-20">
+<description>&lt;a href="https://grabcad.com/library/msop-and-tssop-packages-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":-90.0,"rz":0.0}--&gt;</description>
 <smd name="EP" x="0" y="0" dx="3" dy="4.2" layer="1"/>
 <smd name="1" x="-2.97" y="2.925" dx="1.78" dy="0.42" layer="1"/>
 <smd name="2" x="-2.97" y="2.275" dx="1.78" dy="0.42" layer="1"/>
@@ -6144,7 +6146,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <gate name="G$1" symbol="TPS54X02" x="0" y="0"/>
 </gates>
 <devices>
-<device name="" package="SOT23-6@1">
+<device name="" package="SOT23-6">
 <connects>
 <connect gate="G$1" pin="BOOT" pad="6"/>
 <connect gate="G$1" pin="EN" pad="5"/>
@@ -6261,6 +6263,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="-1.9" y1="-0.9" x2="-1.9" y2="0.9" width="0.1" layer="21"/>
 </package>
 <package name="SOT-583">
+<description>&lt;a href="https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&amp;id=2810560"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <smd name="2" x="-0.75" y="0.25" dx="0.67" dy="0.3" layer="1" roundness="25"/>
 <smd name="3" x="-0.75" y="-0.25" dx="0.67" dy="0.3" layer="1" roundness="25"/>
 <smd name="1" x="-0.75" y="0.75" dx="0.67" dy="0.3" layer="1" roundness="25"/>
@@ -6610,6 +6613,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <rectangle x1="1.3" y1="-1.05" x2="2.7" y2="1.05" layer="51"/>
 </package>
 <package name="SOD523">
+<description>&lt;a href="https://grabcad.com/library/discrete-smd-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.7,"ty":0.0,"tz":0.0,"rx":90.0,"ry":180.0,"rz":0.0}--&gt;</description>
 <smd name="A" x="0.7" y="0" dx="0.6" dy="0.5" layer="1" rot="R270"/>
 <smd name="C" x="-0.7" y="0" dx="0.6" dy="0.5" layer="1" rot="R270"/>
 <wire x1="0.625" y1="-0.425" x2="-0.275" y2="-0.425" width="0.1" layer="21"/>
@@ -6621,7 +6625,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <rectangle x1="0.55" y1="-0.25" x2="0.95" y2="0.25" layer="51" rot="R180"/>
 <rectangle x1="-0.95" y1="-0.25" x2="-0.55" y2="0.25" layer="51" rot="R180"/>
 </package>
-<package name="SOD123F@1">
+<package name="SOD123F">
 <description>http://www.nxp.com/documents/data_sheet/PMEG6020ER.pdf
 &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":180.0,"rz":0.0}--&gt;</description>
 <wire x1="-1.45" y1="1.05" x2="-0.6" y2="1.05" width="0.15" layer="21"/>
@@ -6642,20 +6646,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 </packages>
 <symbols>
 <symbol name="D">
-<wire x1="-1.27" y1="-1.27" x2="1.27" y2="0" width="0.1524" layer="94"/>
-<wire x1="1.27" y1="0" x2="-1.27" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="1.27" y1="1.27" x2="1.27" y2="0" width="0.1524" layer="94"/>
-<wire x1="-1.27" y1="1.27" x2="-1.27" y2="0" width="0.1524" layer="94"/>
-<wire x1="-1.27" y1="0" x2="-1.27" y2="-1.27" width="0.1524" layer="94"/>
-<wire x1="1.27" y1="0" x2="1.27" y2="-1.27" width="0.1524" layer="94"/>
-<wire x1="-2.54" y1="0" x2="-1.27" y2="0" width="0.1524" layer="94"/>
-<wire x1="2.54" y1="0" x2="1.27" y2="0" width="0.1524" layer="94"/>
-<text x="0" y="1.778" size="1.016" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
-<text x="0" y="-1.778" size="0.635" layer="95" font="vector" ratio="10" align="center">&gt;MANF#</text>
-<pin name="A" x="-2.54" y="0" visible="off" length="point" direction="pas"/>
-<pin name="C" x="2.54" y="0" visible="off" length="point" direction="pas" rot="R180"/>
-</symbol>
-<symbol name="D@1">
 <wire x1="-1.27" y1="-1.27" x2="1.27" y2="0" width="0.1524" layer="94"/>
 <wire x1="1.27" y1="0" x2="-1.27" y2="1.27" width="0.1524" layer="94"/>
 <wire x1="1.27" y1="1.27" x2="1.27" y2="0" width="0.1524" layer="94"/>
@@ -6717,10 +6707,10 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <deviceset name="CRS08" prefix="D">
 <description>Diode Schottky 30V 1.5A Surface Mount S-FLAT (1.6x3.5)</description>
 <gates>
-<gate name="G$1" symbol="D@1" x="2.54" y="2.54"/>
+<gate name="G$1" symbol="D" x="2.54" y="2.54"/>
 </gates>
 <devices>
-<device name="" package="SOD123F@1">
+<device name="" package="SOD123F">
 <connects>
 <connect gate="G$1" pin="A" pad="A"/>
 <connect gate="G$1" pin="C" pad="C"/>
@@ -6740,6 +6730,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <library name="power_inductors">
 <packages>
 <package name="YSPI1050">
+<description>&lt;a href="https://www.we-online.com/en/components/products/WE-LHMI#/articles/WE-LHMI-1040"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <wire x1="-5.75" y1="-5" x2="5.75" y2="-5" width="0.1" layer="51"/>
 <wire x1="-5.75" y1="-5" x2="-5.75" y2="5" width="0.1" layer="51"/>
 <wire x1="-5.75" y1="5" x2="5.75" y2="5" width="0.1" layer="51"/>
@@ -6772,18 +6763,8 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="-4" y1="-4" x2="-4" y2="-3.9" width="0.2" layer="21"/>
 <text x="0" y="0" size="1.5" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
 </package>
-<package name="SWPA5040S@1">
-<description>&lt;a href=https://datasheet.lcsc.com/lcsc/1809291619_Sunlord-SWPA5040S330MT_C86618.pdf&gt;Datasheet&lt;/a&gt;
-&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
-<smd name="1" x="-1.85" y="0" dx="4.2" dy="1.4" layer="1" rot="R90"/>
-<smd name="2" x="1.85" y="0" dx="4.2" dy="1.4" layer="1" rot="R90"/>
-<wire x1="-2.7" y1="2.25" x2="-2.7" y2="-2.25" width="0.1" layer="21"/>
-<wire x1="-2.7" y1="-2.25" x2="2.7" y2="-2.25" width="0.1" layer="21"/>
-<wire x1="2.7" y1="-2.25" x2="2.7" y2="2.25" width="0.1" layer="21"/>
-<wire x1="2.7" y1="2.25" x2="-2.7" y2="2.25" width="0.1" layer="21"/>
-<text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
-</package>
 <package name="SWPA8065S">
+<description>&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":1.3986,"rx":0.0,"ry":0.0,"rz":90.0}--&gt;</description>
 <smd name="1" x="-3" y="0" dx="2.2" dy="7.5" layer="1"/>
 <smd name="2" x="3" y="0" dx="2.2" dy="7.5" layer="1"/>
 <wire x1="-4" y1="4" x2="-4" y2="-4" width="0.1524" layer="51"/>
@@ -6869,7 +6850,8 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <text x="0" y="0" size="2" layer="25" font="vector" ratio="12" align="center">&gt;NAME</text>
 </package>
 <package name="SRP1265A">
-<description>&lt;a href =https://www.bourns.com/docs/Product-Datasheets/SRP1265A.pdf&gt;Datasheet&lt;/a&gt;</description>
+<description>&lt;a href =https://www.bourns.com/docs/Product-Datasheets/SRP1265A.pdf&gt;Datasheet&lt;/a&gt;
+&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <wire x1="-6.75" y1="5.6" x2="-6.75" y2="-5.6" width="0.1" layer="51"/>
 <wire x1="-6.75" y1="-5.6" x2="-6.05" y2="-6.3" width="0.1" layer="51" curve="90"/>
 <wire x1="-6.05" y1="-6.3" x2="6.05" y2="-6.3" width="0.1" layer="51"/>
@@ -6955,22 +6937,19 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <smd name="2" x="2.794" y="0" dx="2.54" dy="3.3528" layer="1" roundness="5"/>
 <text x="0" y="0" size="0.8" layer="25" font="vector" ratio="10" rot="R90" align="center">&gt;NAME</text>
 </package>
+<package name="SWPA5040S">
+<description>&lt;a href=https://datasheet.lcsc.com/lcsc/1809291619_Sunlord-SWPA5040S330MT_C86618.pdf&gt;Datasheet&lt;/a&gt;
+&lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
+<smd name="1" x="-1.85" y="0" dx="4.2" dy="1.4" layer="1" rot="R90"/>
+<smd name="2" x="1.85" y="0" dx="4.2" dy="1.4" layer="1" rot="R90"/>
+<wire x1="-2.7" y1="2.25" x2="-2.7" y2="-2.25" width="0.1" layer="21"/>
+<wire x1="-2.7" y1="-2.25" x2="2.7" y2="-2.25" width="0.1" layer="21"/>
+<wire x1="2.7" y1="-2.25" x2="2.7" y2="2.25" width="0.1" layer="21"/>
+<wire x1="2.7" y1="2.25" x2="-2.7" y2="2.25" width="0.1" layer="21"/>
+<text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
+</package>
 </packages>
 <symbols>
-<symbol name="L@1">
-<pin name="1" x="-5.08" y="0" visible="off" length="point" direction="pas"/>
-<pin name="2" x="5.08" y="0" visible="off" length="point" direction="pas" rot="R180"/>
-<text x="0" y="-0.762" size="0.889" layer="96" font="vector" ratio="15" align="center">&gt;VALUE</text>
-<text x="0" y="1.778" size="1.27" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
-<wire x1="-3.048" y1="0" x2="-2.032" y2="1.016" width="0.1524" layer="94" curve="-90"/>
-<wire x1="-2.032" y1="1.016" x2="-1.016" y2="0" width="0.1524" layer="94" curve="-90"/>
-<wire x1="-1.016" y1="0" x2="0" y2="1.016" width="0.1524" layer="94" curve="-90"/>
-<wire x1="0" y1="1.016" x2="1.016" y2="0" width="0.1524" layer="94" curve="-90"/>
-<wire x1="1.016" y1="0" x2="2.032" y2="1.016" width="0.1524" layer="94" curve="-90"/>
-<wire x1="2.032" y1="1.016" x2="3.048" y2="0" width="0.1524" layer="94" curve="-90"/>
-<wire x1="-3.048" y1="0" x2="-5.08" y2="0" width="0.1524" layer="94"/>
-<wire x1="3.048" y1="0" x2="5.08" y2="0" width="0.1524" layer="94"/>
-</symbol>
 <symbol name="L">
 <pin name="1" x="-5.08" y="0" visible="off" length="point" direction="pas"/>
 <pin name="2" x="5.08" y="0" visible="off" length="point" direction="pas" rot="R180"/>
@@ -6990,7 +6969,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <deviceset name="68µH" prefix="L">
 <description>Power inductor</description>
 <gates>
-<gate name="G$1" symbol="L@1" x="-2.54" y="5.08"/>
+<gate name="G$1" symbol="L" x="-2.54" y="5.08"/>
 </gates>
 <devices>
 <device name="-YSPI1050" package="YSPI1050">
@@ -7027,10 +7006,10 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <deviceset name="15µH" prefix="L">
 <description>10uH</description>
 <gates>
-<gate name="G$1" symbol="L@1" x="0" y="0"/>
+<gate name="G$1" symbol="L" x="0" y="0"/>
 </gates>
 <devices>
-<device name="-SWPA5040S" package="SWPA5040S@1">
+<device name="-SWPA5040S" package="SWPA5040S">
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
@@ -7301,7 +7280,28 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <pad name="6" x="6.35" y="0" drill="1" diameter="1.7" rot="R90"/>
 <text x="0" y="2" size="1" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
 </package>
-<package name="1X06-PTH-2" urn="urn:adsk.eagle:footprint:6650267/2">
+<package name="PBS6">
+<description>&lt;a href="https://grabcad.com/library/pbs-connectors-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":-6.35,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
+<pad name="1" x="-6.35" y="0" drill="1" diameter="1.8" rot="R90"/>
+<pad name="2" x="-3.81" y="0" drill="1" diameter="1.8" rot="R90"/>
+<pad name="3" x="-1.27" y="0" drill="1" diameter="1.8" rot="R90"/>
+<pad name="4" x="1.27" y="0" drill="1" diameter="1.8" rot="R90"/>
+<pad name="5" x="3.81" y="0" drill="1" diameter="1.8" rot="R90"/>
+<pad name="6" x="6.35" y="0" drill="1" diameter="1.8" rot="R90"/>
+<text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
+<rectangle x1="-1.524" y1="-0.254" x2="-1.016" y2="0.254" layer="51"/>
+<rectangle x1="-4.064" y1="-0.254" x2="-3.556" y2="0.254" layer="51"/>
+<rectangle x1="-6.604" y1="-0.254" x2="-6.096" y2="0.254" layer="51"/>
+<rectangle x1="1.016" y1="-0.254" x2="1.524" y2="0.254" layer="51"/>
+<rectangle x1="3.556" y1="-0.254" x2="4.064" y2="0.254" layer="51"/>
+<rectangle x1="6.096" y1="-0.254" x2="6.604" y2="0.254" layer="51"/>
+<wire x1="-7.62" y1="-1.27" x2="-7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="-7.62" y1="1.27" x2="7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="1.27" x2="7.62" y2="-1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="-1.27" x2="-7.62" y2="-1.27" width="0.127" layer="21"/>
+</package>
+<package name="PLS2-6">
+<description>&lt;a href="https://grabcad.com/library/pls2-connectors-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":-5.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <pad name="1" x="-5" y="0" drill="0.8" diameter="1.4"/>
 <pad name="2" x="-3" y="0" drill="0.8" diameter="1.4"/>
 <pad name="3" x="-1" y="0" drill="0.8" diameter="1.4"/>
@@ -7348,7 +7348,8 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="4.5" y1="-1" x2="4" y2="-0.5" width="0.15" layer="21"/>
 <text x="0" y="1.6" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
 </package>
-<package name="1X06-PTH-2-FEMALE" urn="urn:adsk.eagle:footprint:7470095/2">
+<package name="PBS2-6">
+<description>&lt;a href="https://grabcad.com/library/pbs2-connectors-h6-35-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":-5.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <pad name="1" x="-5" y="0" drill="0.8" diameter="1.4"/>
 <pad name="2" x="-3" y="0" drill="0.8" diameter="1.4"/>
 <pad name="3" x="-1" y="0" drill="0.8" diameter="1.4"/>
@@ -7362,26 +7363,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="-6" y1="1" x2="-6" y2="-1" width="0.15" layer="21"/>
 <wire x1="-6" y1="-1" x2="-4.5" y2="-1" width="0.15" layer="21"/>
 </package>
-<package name="1X06-PTH-2.54-FEMALE" urn="urn:adsk.eagle:footprint:15321846/1">
-<pad name="1" x="-6.35" y="0" drill="1" diameter="1.8" rot="R90"/>
-<pad name="2" x="-3.81" y="0" drill="1" diameter="1.8" rot="R90"/>
-<pad name="3" x="-1.27" y="0" drill="1" diameter="1.8" rot="R90"/>
-<pad name="4" x="1.27" y="0" drill="1" diameter="1.8" rot="R90"/>
-<pad name="5" x="3.81" y="0" drill="1" diameter="1.8" rot="R90"/>
-<pad name="6" x="6.35" y="0" drill="1" diameter="1.8" rot="R90"/>
-<text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
-<rectangle x1="-1.524" y1="-0.254" x2="-1.016" y2="0.254" layer="51"/>
-<rectangle x1="-4.064" y1="-0.254" x2="-3.556" y2="0.254" layer="51"/>
-<rectangle x1="-6.604" y1="-0.254" x2="-6.096" y2="0.254" layer="51"/>
-<rectangle x1="1.016" y1="-0.254" x2="1.524" y2="0.254" layer="51"/>
-<rectangle x1="3.556" y1="-0.254" x2="4.064" y2="0.254" layer="51"/>
-<rectangle x1="6.096" y1="-0.254" x2="6.604" y2="0.254" layer="51"/>
-<wire x1="-7.62" y1="-1.27" x2="-7.62" y2="1.27" width="0.127" layer="21"/>
-<wire x1="-7.62" y1="1.27" x2="7.62" y2="1.27" width="0.127" layer="21"/>
-<wire x1="7.62" y1="1.27" x2="7.62" y2="-1.27" width="0.127" layer="21"/>
-<wire x1="7.62" y1="-1.27" x2="-7.62" y2="-1.27" width="0.127" layer="21"/>
-</package>
-<package name="PLS6R-D" urn="urn:adsk.eagle:footprint:26928326/1">
+<package name="PLS6R-D">
 <pad name="1" x="-6.35" y="0" drill="1" diameter="1.7" rot="R90"/>
 <pad name="2" x="-3.81" y="0" drill="1" diameter="1.7" rot="R90"/>
 <pad name="3" x="-1.27" y="0" drill="1" diameter="1.7" rot="R90"/>
@@ -7457,7 +7439,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="6.25" y1="10.05" x2="6.05" y2="9.85" width="0.1" layer="51"/>
 <wire x1="6.05" y1="9.85" x2="6.05" y2="4.05" width="0.1" layer="51"/>
 </package>
-<package name="1X06-SMD-SIDEMOUNT-2.54" urn="urn:adsk.eagle:footprint:36284966/3" library_version="123" library_locally_modified="yes">
+<package name="1X06-SMD-SIDEMOUNT-2.54">
 <text x="0" y="2.54" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
 <smd name="1" x="-6.35" y="0" dx="3.2" dy="1" layer="1" rot="R90"/>
 <smd name="2" x="-3.81" y="0" dx="3.2" dy="1" layer="1" rot="R90"/>
@@ -7491,7 +7473,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <rectangle x1="3.51" y1="-11.11" x2="4.11" y2="0.89" layer="51" rot="R180"/>
 <rectangle x1="6.05" y1="-11.11" x2="6.65" y2="0.89" layer="51" rot="R180"/>
 </package>
-<package name="1X06-PTH-2-RA" urn="urn:adsk.eagle:footprint:40420784/2">
+<package name="1X06-PTH-2-RA">
 <pad name="3" x="-1" y="0" drill="0.8" diameter="1.5"/>
 <pad name="2" x="-3" y="0" drill="0.8" diameter="1.5"/>
 <pad name="1" x="-5" y="0" drill="0.8" diameter="1.5"/>
@@ -7569,43 +7551,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <wire x1="6" y1="1" x2="6" y2="3" width="0.1" layer="21"/>
 </package>
 </packages>
-<packages3d>
-<package3d name="1X06-PTH-2.54" urn="urn:adsk.eagle:package:2540381/3" locally_modified="yes" type="model">
-<packageinstances>
-<packageinstance name="PLS6"/>
-</packageinstances>
-</package3d>
-<package3d name="1X06-PTH-2" urn="urn:adsk.eagle:package:6650269/3" type="model">
-<packageinstances>
-<packageinstance name="1X06-PTH-2"/>
-</packageinstances>
-</package3d>
-<package3d name="1X06-PTH-2-FEMALE" urn="urn:adsk.eagle:package:7470096/3" type="model">
-<packageinstances>
-<packageinstance name="1X06-PTH-2-FEMALE"/>
-</packageinstances>
-</package3d>
-<package3d name="1X06-PTH-2.54-FEMALE" urn="urn:adsk.eagle:package:15321847/2" type="model">
-<packageinstances>
-<packageinstance name="1X06-PTH-2.54-FEMALE"/>
-</packageinstances>
-</package3d>
-<package3d name="PLS6R-D" urn="urn:adsk.eagle:package:26928328/2" type="model">
-<packageinstances>
-<packageinstance name="PLS6R-D"/>
-</packageinstances>
-</package3d>
-<package3d name="1X06-SMD-SIDEMOUNT-2.54" urn="urn:adsk.eagle:package:36284967/4" type="model">
-<packageinstances>
-<packageinstance name="1X06-SMD-SIDEMOUNT-2.54"/>
-</packageinstances>
-</package3d>
-<package3d name="1X06-PTH-2-RA" urn="urn:adsk.eagle:package:40420785/4" type="model">
-<packageinstances>
-<packageinstance name="1X06-PTH-2-RA"/>
-</packageinstances>
-</package3d>
-</packages3d>
 <symbols>
 <symbol name="M06">
 <wire x1="6.35" y1="0" x2="0" y2="0" width="0.4064" layer="94"/>
@@ -7626,7 +7571,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <pin name="4" x="7.62" y="10.16" visible="pin" length="short" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="5" x="7.62" y="12.7" visible="pin" length="short" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="6" x="7.62" y="15.24" visible="pin" length="short" direction="pas" swaplevel="1" rot="R180"/>
-<text x="2.54" y="19.05" size="1.778" layer="95" font="vector" ratio="15" align="center">&gt;NAME</text>
+<text x="2.54" y="19.05" size="1.778" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -7645,14 +7590,11 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:2540381/3"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
 </device>
-<device name="-2-MALE" package="1X06-PTH-2">
+<device name="-2-MALE" package="PLS2-6">
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
@@ -7661,14 +7603,11 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:6650269/3"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
 </device>
-<device name="-2-FEMALE" package="1X06-PTH-2-FEMALE">
+<device name="-2-FEMALE" package="PBS2-6">
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
@@ -7677,9 +7616,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:7470096/3"/>
-</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="DIGIKEY#" value="S5751-06-ND" constant="no"/>
@@ -7688,7 +7624,7 @@ TYPE C / EIA 6032 / &lt;br&gt;
 </technology>
 </technologies>
 </device>
-<device name="-2.54-FEMALE" package="1X06-PTH-2.54-FEMALE">
+<device name="-2.54-FEMALE" package="PBS6">
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
@@ -7697,9 +7633,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:15321847/2"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
@@ -7713,9 +7646,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:26928328/2"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
@@ -7729,9 +7659,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:36284967/4"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
@@ -7745,9 +7672,6 @@ TYPE C / EIA 6032 / &lt;br&gt;
 <connect gate="G$1" pin="5" pad="5"/>
 <connect gate="G$1" pin="6" pad="6"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:40420785/4"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
@@ -7794,7 +7718,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf
 <smd name="4" x="-1.15" y="0.9" dx="1.3" dy="1.1" layer="1"/>
 <text x="0" y="0" size="0.5" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
 </package>
-<package name="OSCILLATOR-5.0X3.2-4P" urn="urn:adsk.eagle:footprint:2539109/2">
+<package name="OSCILLATOR-5.0X3.2-4P">
 <smd name="1" x="-2" y="-1.2" dx="1.8" dy="1.2" layer="1"/>
 <smd name="4" x="-2" y="1.2" dx="1.8" dy="1.2" layer="1"/>
 <smd name="3" x="2" y="1.2" dx="1.8" dy="1.2" layer="1"/>
@@ -7814,7 +7738,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf
 <wire x1="-0.9" y1="-0.4" x2="-0.9" y2="-2" width="0.15" layer="21"/>
 <text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
 </package>
-<package name="OSCILLATOR-2.0X1.6-4P" urn="urn:adsk.eagle:footprint:11680930/1">
+<package name="OSCILLATOR-2.0X1.6-4P">
 <smd name="2" x="-0.675" y="0.5" dx="0.75" dy="0.7" layer="1" rot="R180"/>
 <smd name="1" x="0.675" y="0.5" dx="0.75" dy="0.7" layer="1" rot="R180"/>
 <smd name="3" x="-0.675" y="-0.5" dx="0.75" dy="0.7" layer="1" rot="R180"/>
@@ -7829,7 +7753,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf
 <wire x1="0.25" y1="-0.8" x2="-0.25" y2="-0.8" width="0.1" layer="21"/>
 <text x="0" y="0" size="0.5" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
 </package>
-<package name="OSCILLATOR-6.0X3.5-4P" urn="urn:adsk.eagle:footprint:18214840/1">
+<package name="OSCILLATOR-6.0X3.5-4P">
 <smd name="1" x="-2.2" y="-1.2" dx="1.8" dy="1.4" layer="1"/>
 <smd name="4" x="-2.2" y="1.2" dx="1.8" dy="1.4" layer="1"/>
 <smd name="3" x="2.2" y="1.2" dx="1.8" dy="1.4" layer="1"/>
@@ -7850,31 +7774,6 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf
 <text x="0" y="0" size="1" layer="25" font="vector" ratio="15" align="center">&gt;NAME</text>
 </package>
 </packages>
-<packages3d>
-<package3d name="OSCILLATOR-3.2X2.5-4P" urn="urn:adsk.eagle:package:2539117/3" type="model">
-<description>3.2x2.5 MM Chrystal Oscillator
-
-http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
-<packageinstances>
-<packageinstance name="OSCILLATOR-3.2X2.5-4P"/>
-</packageinstances>
-</package3d>
-<package3d name="OSCILLATOR-5X3.2-4P" urn="urn:adsk.eagle:package:2539116/3" type="model">
-<packageinstances>
-<packageinstance name="OSCILLATOR-5.0X3.2-4P"/>
-</packageinstances>
-</package3d>
-<package3d name="OSCILLATOR-2.0X1.6-4P" urn="urn:adsk.eagle:package:11680931/2" type="model">
-<packageinstances>
-<packageinstance name="OSCILLATOR-2.0X1.6-4P"/>
-</packageinstances>
-</package3d>
-<package3d name="OSCILLATOR-6.0X3.5-4P" urn="urn:adsk.eagle:package:18214841/1" type="box">
-<packageinstances>
-<packageinstance name="OSCILLATOR-6.0X3.5-4P"/>
-</packageinstances>
-</package3d>
-</packages3d>
 <symbols>
 <symbol name="Q-3P">
 <wire x1="1.016" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
@@ -7889,14 +7788,12 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <wire x1="-1.016" y1="1.778" x2="-1.016" y2="0" width="0.254" layer="94"/>
 <wire x1="-1.016" y1="0" x2="-1.016" y2="-1.778" width="0.254" layer="94"/>
 <wire x1="0" y1="-2.54" x2="0" y2="-1.524" width="0.1524" layer="94"/>
-<text x="0" y="2.794" size="1.778" layer="95" font="vector" ratio="15" align="center">&gt;NAME</text>
-<text x="1.524" y="-1.016" size="0.889" layer="96" font="vector" ratio="15" align="center-left">&gt;VALUE</text>
-<text x="-3.429" y="-1.143" size="0.8636" layer="93">1</text>
-<text x="2.794" y="-1.143" size="0.8636" layer="93">2</text>
+<text x="0" y="2.794" size="1.27" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
+<text x="1.524" y="-1.016" size="0.889" layer="96" font="vector" ratio="10" align="center-left">&gt;VALUE</text>
 <text x="-2.032" y="-1.016" size="0.889" layer="96" font="vector" ratio="15" align="center">&gt;ALLOCATED</text>
 <pin name="2" x="2.54" y="0" visible="off" length="point" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="1" x="-2.54" y="0" visible="off" length="point" direction="pas" swaplevel="1"/>
-<pin name="GND" x="0" y="-2.54" visible="off" length="point" rot="R90"/>
+<pin name="GND" x="0" y="-2.54" visible="off" length="point" direction="pwr" rot="R90"/>
 </symbol>
 </symbols>
 <devicesets>
@@ -7912,9 +7809,6 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <connect gate="P" pin="2" pad="3"/>
 <connect gate="P" pin="GND" pad="2 4"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:2539117/3"/>
-</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="ALLOCATED" value="" constant="no"/>
@@ -7923,6 +7817,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <attribute name="LOAD_CAPACITANCE" value="" constant="no"/>
 <attribute name="MANF" value="" constant="no"/>
 <attribute name="MANF#" value="" constant="no"/>
+<attribute name="RU" value="Кварцевый резонатор" constant="no"/>
 <attribute name="VALUE" value="" constant="no"/>
 </technology>
 <technology name="-13.56MHZ">
@@ -7932,6 +7827,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <attribute name="LOAD_CAPACITANCE" value="18pF" constant="no"/>
 <attribute name="MANF" value="Abracon LLC" constant="no"/>
 <attribute name="MANF#" value="ABM8G-13.560MHZ-18-D2Y-T" constant="no"/>
+<attribute name="RU" value="Кварцевый резонатор" constant="no"/>
 <attribute name="VALUE" value="13.56MHz" constant="no"/>
 </technology>
 <technology name="-16MHZ">
@@ -7941,6 +7837,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <attribute name="LOAD_CAPACITANCE" value="" constant="no"/>
 <attribute name="MANF" value="AVX Corp/Kyocera Corp" constant="no"/>
 <attribute name="MANF#" value="CX3225GB16000P0HPQCC" constant="no"/>
+<attribute name="RU" value="Кварцевый резонатор" constant="no"/>
 <attribute name="VALUE" value="16MHz" constant="no"/>
 </technology>
 <technology name="-24MHZ">
@@ -7950,6 +7847,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <attribute name="LOAD_CAPACITANCE" value="" constant="no"/>
 <attribute name="MANF" value="Kyocera International Inc. Electronic Components" constant="no"/>
 <attribute name="MANF#" value="CX3225GB24000P0HPQCC" constant="no"/>
+<attribute name="RU" value="Кварцевый резонатор" constant="no"/>
 <attribute name="VALUE" value="24MHz" constant="no"/>
 </technology>
 </technologies>
@@ -7960,9 +7858,6 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <connect gate="P" pin="2" pad="3"/>
 <connect gate="P" pin="GND" pad="2 4"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:2539116/3"/>
-</package3dinstances>
 <technologies>
 <technology name="-25MHZ">
 <attribute name="DIGIKEY#" value="535-9128-1-ND" constant="no"/>
@@ -7984,9 +7879,6 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <connect gate="P" pin="2" pad="3"/>
 <connect gate="P" pin="GND" pad="2 4"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:11680931/2"/>
-</package3dinstances>
 <technologies>
 <technology name="-16MHZ">
 <attribute name="DIGIKEY#" value="644-1360-1-ND" constant="no"/>
@@ -8003,9 +7895,6 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 <connect gate="P" pin="2" pad="3"/>
 <connect gate="P" pin="GND" pad="2 4"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:18214841/1"/>
-</package3dinstances>
 <technologies>
 <technology name=""/>
 </technologies>
@@ -8016,7 +7905,7 @@ http://www.txccrystal.com/images/pdf/7m-accuracy.pdf</description>
 </library>
 <library name="stm32">
 <packages>
-<package name="TQFP64" urn="urn:adsk.eagle:footprint:41365709/1" locally_modified="yes">
+<package name="TQFP64">
 <description>&lt;b&gt;Thin Quad Flat Pack&lt;/b&gt;&lt;p&gt;
 package type TQ
 &lt;!--3d:{"tx":4.696,"ty":5.3288,"tz":-0.5651,"rx":180.0,"ry":0.0,"rz":180.0}--&gt;</description>
@@ -8160,18 +8049,9 @@ package type TQ
 <rectangle x1="-3.85" y1="4.8" x2="-3.65" y2="6" layer="51"/>
 </package>
 </packages>
-<packages3d>
-<package3d name="TQFP64-10X10" urn="urn:adsk.eagle:package:2473349/6" type="model">
-<description>&lt;b&gt;Thin Quad Flat Pack&lt;/b&gt;&lt;p&gt;
-package type TQ</description>
-<packageinstances>
-<packageinstance name="TQFP64"/>
-</packageinstances>
-</package3d>
-</packages3d>
 <symbols>
 <symbol name="STM32F10XRB">
-<pin name="VBAT" x="-2.54" y="50.8" length="short"/>
+<pin name="VBAT" x="-2.54" y="50.8" length="short" direction="pwr"/>
 <pin name="PC13" x="-2.54" y="48.26" length="short"/>
 <pin name="PC14" x="-2.54" y="45.72" length="short"/>
 <pin name="PC15" x="-2.54" y="43.18" length="short"/>
@@ -8182,14 +8062,14 @@ package type TQ</description>
 <pin name="PC1" x="-2.54" y="30.48" length="short"/>
 <pin name="PC2" x="-2.54" y="27.94" length="short"/>
 <pin name="PC3" x="-2.54" y="25.4" length="short"/>
-<pin name="VSSA" x="-2.54" y="22.86" length="short"/>
-<pin name="VDDA" x="-2.54" y="20.32" length="short"/>
+<pin name="VSSA" x="-2.54" y="22.86" length="short" direction="pwr"/>
+<pin name="VDDA" x="-2.54" y="20.32" length="short" direction="pwr"/>
 <pin name="PA0-WKUP" x="-2.54" y="17.78" length="short"/>
 <pin name="PA1" x="-2.54" y="15.24" length="short"/>
 <pin name="PA2" x="-2.54" y="12.7" length="short"/>
 <pin name="PA3" x="12.7" y="-2.54" length="short" rot="R90"/>
-<pin name="VSS@1" x="15.24" y="-2.54" length="short" rot="R90"/>
-<pin name="VDD@1" x="17.78" y="-2.54" length="short" rot="R90"/>
+<pin name="VSS@1" x="15.24" y="-2.54" length="short" direction="pwr" rot="R90"/>
+<pin name="VDD@1" x="17.78" y="-2.54" length="short" direction="pwr" rot="R90"/>
 <pin name="PA4" x="20.32" y="-2.54" length="short" rot="R90"/>
 <pin name="PA5" x="22.86" y="-2.54" length="short" rot="R90"/>
 <pin name="PA6" x="25.4" y="-2.54" length="short" rot="R90"/>
@@ -8201,8 +8081,8 @@ package type TQ</description>
 <pin name="PB2" x="40.64" y="-2.54" length="short" rot="R90"/>
 <pin name="PB10" x="43.18" y="-2.54" length="short" rot="R90"/>
 <pin name="PB11" x="45.72" y="-2.54" length="short" rot="R90"/>
-<pin name="VSS@2" x="48.26" y="-2.54" length="short" rot="R90"/>
-<pin name="VDD@2" x="50.8" y="-2.54" length="short" rot="R90"/>
+<pin name="VSS@2" x="48.26" y="-2.54" length="short" direction="pwr" rot="R90"/>
+<pin name="VDD@2" x="50.8" y="-2.54" length="short" direction="pwr" rot="R90"/>
 <pin name="PB12" x="66.04" y="12.7" length="short" rot="R180"/>
 <pin name="PB13" x="66.04" y="15.24" length="short" rot="R180"/>
 <pin name="PB14" x="66.04" y="17.78" length="short" rot="R180"/>
@@ -8217,8 +8097,8 @@ package type TQ</description>
 <pin name="PA11" x="66.04" y="40.64" length="short" rot="R180"/>
 <pin name="PA12" x="66.04" y="43.18" length="short" rot="R180"/>
 <pin name="PA13" x="66.04" y="45.72" length="short" rot="R180"/>
-<pin name="VSS@3" x="66.04" y="48.26" length="short" rot="R180"/>
-<pin name="VDD@3" x="66.04" y="50.8" length="short" rot="R180"/>
+<pin name="VSS@3" x="66.04" y="48.26" length="short" direction="pwr" rot="R180"/>
+<pin name="VDD@3" x="66.04" y="50.8" length="short" direction="pwr" rot="R180"/>
 <pin name="PA14" x="50.8" y="66.04" length="short" rot="R270"/>
 <pin name="PA15" x="48.26" y="66.04" length="short" rot="R270"/>
 <pin name="PC10" x="45.72" y="66.04" length="short" rot="R270"/>
@@ -8233,15 +8113,15 @@ package type TQ</description>
 <pin name="BOOT0" x="22.86" y="66.04" length="short" rot="R270"/>
 <pin name="PB8" x="20.32" y="66.04" length="short" rot="R270"/>
 <pin name="PB9" x="17.78" y="66.04" length="short" rot="R270"/>
-<pin name="VSS@4" x="15.24" y="66.04" length="short" rot="R270"/>
-<pin name="VDD@4" x="12.7" y="66.04" length="short" rot="R270"/>
+<pin name="VSS@4" x="15.24" y="66.04" length="short" direction="pwr" rot="R270"/>
+<pin name="VDD@4" x="12.7" y="66.04" length="short" direction="pwr" rot="R270"/>
 <wire x1="5.08" y1="63.5" x2="63.5" y2="63.5" width="0.254" layer="94"/>
 <wire x1="63.5" y1="0" x2="0" y2="0" width="0.254" layer="94"/>
 <wire x1="0" y1="58.42" x2="0" y2="0" width="0.254" layer="94"/>
 <wire x1="63.5" y1="63.5" x2="63.5" y2="0" width="0.254" layer="94"/>
 <wire x1="0" y1="58.42" x2="5.08" y2="63.5" width="0.254" layer="94"/>
-<text x="31.75" y="34.29" size="3.81" layer="95" font="vector" ratio="12" align="center">&gt;NAME</text>
-<text x="31.75" y="29.21" size="3.048" layer="95" font="vector" ratio="12" align="center">&gt;MANF#</text>
+<text x="31.75" y="34.29" size="3.81" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
+<text x="31.75" y="29.21" size="2.54" layer="95" font="vector" ratio="10" align="center">&gt;MANF#</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -8318,9 +8198,6 @@ package type TQ</description>
 <connect gate="G$1" pin="VSS@4" pad="63"/>
 <connect gate="G$1" pin="VSSA" pad="12"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:2473349/6"/>
-</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="DIGIKEY#" value="STM32F105RBT6TR-ND" constant="no"/>
@@ -8335,7 +8212,7 @@ package type TQ</description>
 </library>
 <library name="serial_interfaces">
 <packages>
-<package name="SOIC8" urn="urn:adsk.eagle:footprint:4771000/5" locally_modified="yes">
+<package name="SOIC8">
 <description>https://www.ti.com/lit/ds/snvsaq5a/snvsaq5a.pdf?ts=1602424164509
 &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <wire x1="1.35" y1="-2.4" x2="-1.355" y2="-2.4" width="0.2032" layer="21"/>
@@ -8350,7 +8227,7 @@ package type TQ</description>
 <smd name="8" x="2.7" y="1.905" dx="0.6" dy="1.55" layer="1" rot="R270"/>
 <smd name="6" x="2.7" y="-0.635" dx="0.6" dy="1.55" layer="1" rot="R270"/>
 <smd name="5" x="2.7" y="-1.905" dx="0.6" dy="1.55" layer="1" rot="R270"/>
-<text x="0" y="0" size="1" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
+<text x="0" y="0" size="0.9" layer="25" font="vector" ratio="10" align="center">&gt;NAME</text>
 <rectangle x1="-2.795" y1="1.355" x2="-2.305" y2="2.455" layer="51" rot="R270"/>
 <rectangle x1="-2.795" y1="0.085" x2="-2.305" y2="1.185" layer="51" rot="R270"/>
 <rectangle x1="-2.795" y1="-1.185" x2="-2.305" y2="-0.085" layer="51" rot="R270"/>
@@ -8362,30 +8239,20 @@ package type TQ</description>
 <circle x="-0.75" y="1.75" radius="0.3" width="0.127" layer="21"/>
 </package>
 </packages>
-<packages3d>
-<package3d name="SOIC8" urn="urn:adsk.eagle:package:4771007/12" locally_modified="yes" type="model">
-<description>https://www.ti.com/lit/ds/snvsaq5a/snvsaq5a.pdf?ts=1602424164509</description>
-<packageinstances>
-<packageinstance name="SOIC8"/>
-</packageinstances>
-</package3d>
-</packages3d>
 <symbols>
 <symbol name="SN65HVD232">
-<pin name="D(IN)" x="-2.54" y="7.62" length="short"/>
-<pin name="GND" x="-2.54" y="2.54" length="short"/>
-<pin name="VCC" x="-2.54" y="10.16" length="short"/>
-<pin name="R(OUT)" x="-2.54" y="5.08" length="short"/>
-<pin name="NC@1" x="22.86" y="2.54" length="short" rot="R180"/>
+<pin name="D(IN)" x="-2.54" y="7.62" length="short" direction="in"/>
+<pin name="GND" x="-2.54" y="2.54" length="short" direction="pwr"/>
+<pin name="VCC" x="-2.54" y="10.16" length="short" direction="pwr"/>
+<pin name="R(OUT)" x="-2.54" y="5.08" length="short" direction="out"/>
 <pin name="CANL" x="22.86" y="5.08" length="short" rot="R180"/>
 <pin name="CANH" x="22.86" y="7.62" length="short" rot="R180"/>
-<pin name="NC@2" x="22.86" y="10.16" length="short" rot="R180"/>
 <wire x1="0" y1="12.7" x2="0" y2="0" width="0.254" layer="94"/>
 <wire x1="0" y1="0" x2="20.32" y2="0" width="0.254" layer="94"/>
 <wire x1="20.32" y1="0" x2="20.32" y2="12.7" width="0.254" layer="94"/>
 <wire x1="0" y1="12.7" x2="20.32" y2="12.7" width="0.254" layer="94"/>
-<text x="10.16" y="13.716" size="1.27" layer="95" font="vector" ratio="15" align="center">&gt;NAME</text>
-<text x="10.16" y="-1.016" size="1.27" layer="95" font="vector" ratio="15" align="center">&gt;MANF#</text>
+<text x="10.16" y="13.716" size="1.27" layer="95" font="vector" ratio="10" align="center">&gt;NAME</text>
+<text x="10.16" y="-1.016" size="0.889" layer="95" font="vector" ratio="10" align="center">&gt;MANF#</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -8401,14 +8268,9 @@ package type TQ</description>
 <connect gate="G$1" pin="CANL" pad="6"/>
 <connect gate="G$1" pin="D(IN)" pad="1"/>
 <connect gate="G$1" pin="GND" pad="2"/>
-<connect gate="G$1" pin="NC@1" pad="5"/>
-<connect gate="G$1" pin="NC@2" pad="8"/>
 <connect gate="G$1" pin="R(OUT)" pad="4"/>
 <connect gate="G$1" pin="VCC" pad="3"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:4771007/12"/>
-</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="DIGIKEY#" value="296-26344-1-ND" constant="no"/>
@@ -8423,7 +8285,7 @@ package type TQ</description>
 </library>
 <library name="linear regulators">
 <packages>
-<package name="SOT-223" urn="urn:adsk.eagle:footprint:8640057/1" locally_modified="yes">
+<package name="SOT-223">
 <description>&lt;a href="https://grabcad.com/library/sot223-4-2-3-6-7-3-7-1"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.1,"rx":180.0,"ry":0.0,"rz":0.0}--&gt;</description>
 <wire x1="3.2766" y1="1.651" x2="3.2766" y2="-1.651" width="0.2032" layer="21"/>
 <wire x1="3.2766" y1="-1.651" x2="-3.2766" y2="-1.651" width="0.2032" layer="21"/>
@@ -8463,13 +8325,6 @@ package type TQ</description>
 <rectangle x1="1.8796" y1="-3.6576" x2="2.7432" y2="-1.8034" layer="51"/>
 </package>
 </packages>
-<packages3d>
-<package3d name="SOT-223" urn="urn:adsk.eagle:package:8637283/2" type="model">
-<packageinstances>
-<packageinstance name="SOT-223"/>
-</packageinstances>
-</package3d>
-</packages3d>
 <symbols>
 <symbol name="NCV1117">
 <pin name="IN" x="-2.54" y="5.08" length="short"/>
@@ -8499,9 +8354,6 @@ package type TQ</description>
 <connect gate="G$1" pin="IN" pad="3"/>
 <connect gate="G$1" pin="OUT" pad="2 4"/>
 </connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:8637283/2"/>
-</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="DIGIKEY#" value="LM1117IMPX-3.3/NOPBCT-ND" constant="no"/>
@@ -8516,7 +8368,7 @@ package type TQ</description>
 </deviceset>
 </devicesets>
 </library>
-<library name="SHUNT_RESISTORS">
+<library name="shunt_resistors">
 <packages>
 <package name="R2512-KELVIN">
 <wire x1="-4.3" y1="1.9" x2="4.3" y2="1.9" width="0.1" layer="21"/>
@@ -8617,7 +8469,8 @@ package type TQ</description>
 <smd name="S2" x="3.25" y="0" dx="1.25" dy="0.6" layer="1"/>
 </package>
 <package name="R0612-KELVIN">
-<description>&lt;a href=https://www.lcsc.com/datasheet/C510175.pdf&gt;Drawing&lt;/a&gt;</description>
+<description>&lt;a href=https://www.lcsc.com/datasheet/C510175.pdf&gt;Drawing&lt;/a&gt;
+&lt;a href="https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&amp;id=1752047"&gt;3D model&lt;/a&gt; &lt;!--3d:{"tx":0.0,"ty":0.0,"tz":0.0,"rx":90.0,"ry":90.0,"rz":0.0}--&gt;</description>
 <wire x1="-1.6" y1="0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
 <wire x1="1.6" y1="0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
 <wire x1="1.6" y1="-0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
@@ -8651,8 +8504,8 @@ package type TQ</description>
 <wire x1="-4.064" y1="-2.54" x2="-5.08" y2="-2.54" width="0.1524" layer="94"/>
 <wire x1="2.54" y1="0" x2="4.064" y2="-2.54" width="0.1524" layer="94"/>
 <wire x1="4.064" y1="-2.54" x2="5.08" y2="-2.54" width="0.1524" layer="94"/>
-<text x="0" y="2.794" size="1.778" layer="95" font="vector" ratio="15" rot="R180" align="center">&gt;NAME</text>
-<text x="0" y="-2.54" size="1.016" layer="95" font="vector" ratio="15" align="center">&gt;VALUE</text>
+<text x="0" y="2.794" size="1.778" layer="95" font="vector" ratio="10" rot="R180" align="center">&gt;NAME</text>
+<text x="0" y="-2.54" size="1.016" layer="95" font="vector" ratio="10" align="center">&gt;VALUE</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -8808,6 +8661,17 @@ package type TQ</description>
 <connect gate="R" pin="S2" pad="S2"/>
 </connects>
 <technologies>
+<technology name="">
+<attribute name="DIGIKEY#" value="" constant="no"/>
+<attribute name="MANF" value="" constant="no"/>
+<attribute name="MANF#" value="" constant="no"/>
+<attribute name="OPERATING_TEMP" value="" constant="no"/>
+<attribute name="PACKAGE" value="" constant="no"/>
+<attribute name="POWER" value="" constant="no"/>
+<attribute name="TC" value="" constant="no"/>
+<attribute name="TOLERANCE" value="" constant="no"/>
+<attribute name="VALUE" value="" constant="no"/>
+</technology>
 <technology name="-0.0002R">
 <attribute name="DIGIKEY#" value="CSS2H-3920R-L200FCT-ND" constant="no"/>
 <attribute name="MANF" value="Bourns Inc" constant="no"/>
@@ -9330,7 +9194,7 @@ package type TQ</description>
 <ports>
 <port name="IN" side="left" coord="5.08" direction="pwr"/>
 <port name="OUT" side="right" coord="0" direction="pwr"/>
-<port name="EN" side="left" coord="0" direction="in"/>
+<port name="EN" side="left" coord="0" direction="io"/>
 <port name="GND" side="left" coord="-5.08" direction="pwr"/>
 </ports>
 <variantdefs>
@@ -9628,6 +9492,9 @@ R16||R2 for 12V output</text>
 <wire x1="96.52" y1="96.52" x2="99.06" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="GND13" gate="1" pin="GND"/>
 <pinref part="IC3" gate="G$1" pin="GND"/>
+<wire x1="93.98" y1="96.52" x2="96.52" y2="96.52" width="0.1524" layer="91"/>
+<junction x="96.52" y="96.52"/>
+<label x="93.98" y="96.52" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <wire x1="172.72" y1="81.28" x2="172.72" y2="83.82" width="0.1524" layer="91"/>
@@ -9830,7 +9697,7 @@ R16||R2 for 12V output</text>
 <part name="GND18" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND19" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND13" library="supply_symbols" deviceset="GND" device="" value="GND"/>
-<part name="R14" library="SHUNT_RESISTORS" deviceset="CURRENT_SHUNT_KELVIN" device="-0612-KELVIN" value="CURRENT_SHUNT_KELVIN-0612-KELVIN"/>
+<part name="R14" library="shunt_resistors" deviceset="CURRENT_SHUNT_KELVIN" device="-0612-KELVIN" value="CURRENT_SHUNT_KELVIN-0612-KELVIN"/>
 <part name="R3" library="rc" deviceset="R" device="-0603" technology="-1%" value="000"/>
 <part name="GND16" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="C18" library="rc" deviceset="CPOL" device="-SMD-8X10" value="100u">
@@ -10351,6 +10218,8 @@ is set to around 40 V</text>
 <wire x1="43.18" y1="73.66" x2="43.18" y2="76.2" width="0.1524" layer="91"/>
 <wire x1="40.64" y1="73.66" x2="43.18" y2="73.66" width="0.1524" layer="91"/>
 <junction x="43.18" y="73.66"/>
+<wire x1="43.18" y1="73.66" x2="45.72" y2="73.66" width="0.1524" layer="91"/>
+<label x="45.72" y="73.66" size="1.27" layer="95" xref="yes"/>
 </segment>
 </net>
 <net name="IN" class="0">
@@ -10664,7 +10533,7 @@ is set to around 40 V</text>
 <port name="IN" side="left" coord="5.08" direction="pwr"/>
 <port name="OUT" side="right" coord="0" direction="pwr"/>
 <port name="GND" side="left" coord="-5.08" direction="pwr"/>
-<port name="EN" side="left" coord="0" direction="in"/>
+<port name="EN" side="left" coord="0" direction="io"/>
 </ports>
 <variantdefs>
 <variantdef name="5V"/>
@@ -10864,6 +10733,9 @@ is set to around 40 V</text>
 <wire x1="101.6" y1="86.36" x2="101.6" y2="88.9" width="0.1524" layer="91"/>
 <pinref part="IC1" gate="G$1" pin="GND"/>
 <wire x1="101.6" y1="88.9" x2="104.14" y2="88.9" width="0.1524" layer="91"/>
+<wire x1="101.6" y1="88.9" x2="99.06" y2="88.9" width="0.1524" layer="91"/>
+<junction x="101.6" y="88.9"/>
+<label x="99.06" y="88.9" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C1" gate="G$1" pin="1"/>
@@ -11055,11 +10927,11 @@ is set to around 40 V</text>
 <part name="PAD2" library="PADS" deviceset="PAD" device="-30X20" value="PAD-30X20"/>
 <part name="GND9" library="supply_symbols" deviceset="PGND" device="" value="PGND"/>
 <part name="+P11" library="supply_symbols" deviceset="VBAT1" device=""/>
-<part name="R7" library="rc" deviceset="R" device="-0603" technology="-1%"/>
+<part name="R7" library="rc" deviceset="R" device="-0603" technology="-1%" value="1K"/>
 <part name="LED1" library="rc" deviceset="LED" device="-0603"/>
 <part name="Q2" library="mosfet" deviceset="IRLML0030" device=""/>
 <part name="GND10" library="supply_symbols" deviceset="GND" device="" value="GND"/>
-<part name="R8" library="rc" deviceset="R" device="-0603" technology="-1%"/>
+<part name="R8" library="rc" deviceset="R" device="-0603" technology="-1%" value="10K"/>
 <part name="+P13" library="supply_symbols" deviceset="5V" device=""/>
 <part name="+P14" library="supply_symbols" deviceset="VDC" device=""/>
 <part name="MODULE1" library="dc-dc" deviceset="B0512S-1WR3" device=""/>
@@ -11077,7 +10949,7 @@ is set to around 40 V</text>
 <part name="R9" library="rc" deviceset="R" device="-0603" technology="-1%" value="330R"/>
 <part name="IC2" library="misc" deviceset="LTV-354T" device="-SOP-4"/>
 <part name="MODULE2" library="dc-dc" deviceset="B0512S-1WR3" device=""/>
-<part name="R10" library="rc" deviceset="R" device="-0603" technology="-1%"/>
+<part name="R10" library="rc" deviceset="R" device="-0603" technology="-1%" value="1K"/>
 <part name="LED2" library="rc" deviceset="LED" device="-0603"/>
 <part name="R11" library="rc" deviceset="R" device="-0603" technology="-1%" value="100K"/>
 <part name="R12" library="rc" deviceset="R" device="-0603" technology="-1%" value="100K"/>
@@ -11120,7 +10992,7 @@ is set to around 40 V</text>
 <part name="+P27" library="supply_symbols" deviceset="VDC" device=""/>
 <part name="GND22" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="FRAME2" library="frames" deviceset="A3L-LOC" device=""/>
-<part name="Z1" library="crystal" deviceset="CRYSTAL-4P" device="-3.2X2.5" package3d_urn="urn:adsk.eagle:package:2539117/3" technology="-16MHZ" value="16MHz">
+<part name="Z1" library="crystal" deviceset="CRYSTAL-4P" device="-3.2X2.5" technology="-16MHZ" value="16MHz">
 <attribute name="ALLOCATED" value="+"/>
 <attribute name="DIGIKEY#" value=""/>
 <attribute name="LCSC#" value=""/>
@@ -11174,7 +11046,7 @@ is set to around 40 V</text>
 <attribute name="MANF#" value="CC0603KRX7R9BB104"/>
 <attribute name="VOLTAGE" value="50V"/>
 </part>
-<part name="IC13" library="stm32" deviceset="STM32F105RBT6" device="" package3d_urn="urn:adsk.eagle:package:2473349/6"/>
+<part name="IC13" library="stm32" deviceset="STM32F105RBT6" device=""/>
 <part name="C65" library="rc" deviceset="C" device="-0603" value="0.1u">
 <attribute name="ALLOCATED" value="+"/>
 <attribute name="LCSC#" value="C14663"/>
@@ -11192,7 +11064,7 @@ is set to around 40 V</text>
 <part name="GND31" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND32" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND33" library="supply_symbols" deviceset="GND" device="" value="GND"/>
-<part name="CON8" library="pinhead" deviceset="PINHEAD_1X06" device="-2.54-FEMALE" package3d_urn="urn:adsk.eagle:package:15321847/2">
+<part name="CON8" library="pinhead" deviceset="PINHEAD_1X06" device="-2.54-FEMALE">
 <variant name="basic" populate="no"/>
 <variant name="test" populate="no"/>
 </part>
@@ -11200,7 +11072,7 @@ is set to around 40 V</text>
 <part name="GND100" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND95" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="C60" library="rc" deviceset="C" device="-0805" value="4.7u"/>
-<part name="IC3" library="serial_interfaces" deviceset="SN65HVD232D" device="" package3d_urn="urn:adsk.eagle:package:4771007/12"/>
+<part name="IC3" library="serial_interfaces" deviceset="SN65HVD232D" device=""/>
 <part name="R54" library="rc" deviceset="R" device="-0603" technology="-1%" value="120R"/>
 <part name="GND34" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="C50" library="rc" deviceset="C" device="-0603" value="0.1u">
@@ -11239,7 +11111,7 @@ is set to around 40 V</text>
 <part name="R32" library="rc" deviceset="R" device="-0603" technology="-1%" value="100K"/>
 <part name="R33" library="rc" deviceset="R" device="-0603" technology="-1%" value="100K"/>
 <part name="GND51" library="supply_symbols" deviceset="GND" device="" value="GND"/>
-<part name="IC6" library="linear regulators" deviceset="LM1117-3.3" device="-SOT223" package3d_urn="urn:adsk.eagle:package:8637283/2" value="3.3V">
+<part name="IC6" library="linear regulators" deviceset="LM1117-3.3" device="-SOT223" value="3.3V">
 <attribute name="ELITAN" value="https://www.elitan.ru/price/item99979"/>
 <attribute name="LCSC#" value="C6186"/>
 </part>
@@ -11355,7 +11227,7 @@ is set to around 40 V</text>
 <part name="C5" library="rc" deviceset="C" device="-0603" value="0.1u"/>
 <part name="GND36" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="GND40" library="supply_symbols" deviceset="GND" device="" value="GND"/>
-<part name="IC5" library="serial_interfaces" deviceset="SN65HVD232D" device="" package3d_urn="urn:adsk.eagle:package:4771007/12"/>
+<part name="IC5" library="serial_interfaces" deviceset="SN65HVD232D" device=""/>
 <part name="R44" library="rc" deviceset="R" device="-0603" technology="-1%" value="120R"/>
 <part name="GND41" library="supply_symbols" deviceset="GND" device="" value="GND"/>
 <part name="C6" library="rc" deviceset="C" device="-0603" value="0.1u">
@@ -14552,6 +14424,16 @@ is set to around 40 V</text>
 </nets>
 </sheet>
 </sheets>
+<errors>
+<approved hash="113,1,193.571,130.071,FRAME1,,,,,"/>
+<approved hash="113,2,193.571,130.071,FRAME2,,,,,"/>
+<approved hash="113,2,48.26,192.964,SJ2,,,,,"/>
+<approved hash="113,2,48.26,149.784,SJ3,,,,,"/>
+<approved hash="113,1@MS,130.071,89.431,FRAME1,,,,,"/>
+<approved hash="113,1@HV1,130.071,89.431,FRAME1,,,,,"/>
+<approved hash="113,1@HV2,130.071,89.431,FRAME1,,,,,"/>
+<approved hash="113,1@LV,130.071,89.431,FRAME1,,,,,"/>
+</errors>
 </schematic>
 </drawing>
 <compatibility>
@@ -14568,11 +14450,6 @@ with this version.
 Since Version 8.3, EAGLE supports URNs for individual library
 assets (packages, symbols, and devices). The URNs of those assets
 will not be understood (or retained) with this version.
-</note>
-<note version="8.3" severity="warning">
-Since Version 8.3, EAGLE supports the association of 3D packages
-with devices in libraries, schematics, and board files. Those 3D
-packages will not be understood (or retained) with this version.
 </note>
 </compatibility>
 </eagle>
